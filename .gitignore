@@ -137,3 +137,19 @@ dist
 # Vite logs files
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# エディタ
+.vscode/
+.idea/
+
+# ビルド成果物
+frontend/dist/
+backend/dist/
+
+# 環境変数（念のため明示）
+*.env.local
+*.env.production
